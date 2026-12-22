@@ -122,6 +122,18 @@
     <button class="btn-now" id="btnNow">Back to Now</button>
   </div>
 
+  <div class="card share-card">
+    <h3>Share This App</h3>
+    <button class="btn-share" id="btnShare" type="button" aria-controls="shareOptions" aria-expanded="false">Share with a friend</button>
+    <div class="share-options" id="shareOptions" hidden>
+      <a class="share-option" id="shareWhatsApp" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="share-option" id="shareText">Text message</a>
+      <a class="share-option" id="shareEmail">Email</a>
+      <button class="share-option" id="shareCopy" type="button">Copy link</button>
+    </div>
+    <div class="share-status" id="shareStatus" role="status" aria-live="polite"></div>
+  </div>
+
   <div class="disclaimer">
     <span id="dataDisclaimer">Tidal data from UK Admiralty API where available; harmonic model as fallback.</span><br>
     <span id="waterTempDisclaimer">Water temp uses a same-coast CCO observation where available; otherwise it is Open-Meteo sea-surface temperature from the nearest sea forecast grid cell, so treat it as an estimate rather than a beach thermometer.</span><br>
@@ -133,5 +145,6 @@
 
 <script src="beach-core.js"></script>
 <script src="app.js"></script>
+<script src="share.js"></script>
 </body>
 </html>

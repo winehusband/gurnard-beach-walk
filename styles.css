@@ -397,6 +397,81 @@
     color: white;
   }
 
+  /* === SHARE === */
+  .share-card {
+    padding: 18px 24px;
+  }
+
+  .share-card h3 {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--text-light);
+    margin-bottom: 12px;
+  }
+
+  .btn-share {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: var(--ocean-mid);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .btn-share:active { background: var(--ocean-deep); }
+
+  .share-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  .share-options[hidden] { display: none; }
+
+  .share-option {
+    display: block;
+    padding: 11px 8px;
+    background: transparent;
+    color: var(--ocean-light);
+    border: 2px solid var(--ocean-light);
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .share-option:active {
+    background: var(--ocean-light);
+    color: white;
+  }
+
+  .share-status {
+    min-height: 18px;
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--text-mid);
+    text-align: center;
+    word-break: break-all;
+  }
+
+  .share-status:empty {
+    min-height: 0;
+    margin-top: 0;
+  }
+
   /* === NEXT GOOD WALK === */
   .next-walk-card {
     padding: 18px 24px;
